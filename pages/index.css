@@ -204,3 +204,101 @@
   color: #FFFFFF;
   margin-top: 24px;
 }
+.reservation {
+  background-image: url(../images/background_reservation.svg);
+  background-color:  #D9E7FF;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
+.reservation__title {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 52px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 385px;
+  margin: 0 auto 0 auto;
+}
+
+.form__fieldset {
+  border-radius: 4px;
+  text-align: left;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  border: none;
+}
+.form__label {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  display: block;
+  margin-bottom: 8px;
+}
+.form__input {
+  box-sizing: border-box;
+  width: 100%;
+  border-radius: 4px;
+  font-family: Inter;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 30px;
+  height: 60px;
+  padding: 15px 20px;
+  margin-bottom: 32px;
+}
+
+.form__button {
+  opacity: 100%;
+  border-radius: 4px;
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  max-width: 385px;
+  background-color: #2f80ed;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px 20px;
+  margin-bottom: 32px;
+}
+
+.form__button:hover {
+  opacity: 70%;
+}
+.form__checkbox {
+  border-radius: 2px;
+  width: 20px;
+  height: 20px;
+
+}
+.form__checkbox-label {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+}
+.form__checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.form__checkbox:checked {
+  background-color: #2F80ED;
+  background-image: url(../images/check.svg);
+}

@@ -82,7 +82,23 @@
      </div>
     </section>
     <section class="reservation" id="reservation">
-
+      <h3 class="reservation__title">Reservar uma mesa</h3>
+    <form class="form reservation__form">
+    <fieldset class="form__fieldset">
+    <label class="form__label" for="name">Nome *</label>
+    <input type="text" id="name" required class="form__input" placeholder="Nome">
+    <label class="form__label" for="number">Número de convidados *</label>
+    <input type="number" id="number" required placeholder="1-8" class="form__input">
+    <label class="form__label" for="meeting-time">Data e hora *</label>
+    <input type="datetime-local" id="meeting-time" required class="form__input">
+    <label class="form__label" for="email">Seu e-mail *</label>
+    <input type="email" id="email" required placeholder="email@email.com" class="form__input">
+     <button type="submit" class="form__button">Reservar uma mesa</button>
+    <div class="form__checkbox-wrapper">
+    <input type="checkbox" id="terms" class="form__checkbox" required>
+    <label for="terms" class="form__checkbox-label">Eu concordo com os termos de uso</label></div>
+    </fieldset>
+    </form>
     </section>
   </main>
   <footer class="footer">
