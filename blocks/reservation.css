@@ -1,0 +1,18 @@
+.reservation {
+  background-image: url(../images/background_reservation.svg);
+  background-color:  #D9E7FF;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 100px;
+  padding-bottom: 120px;
+}
+.reservation__title {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 52px;
+  margin: 0 auto 80px;
+  text-align: center;
+}

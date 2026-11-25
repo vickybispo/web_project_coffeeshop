@@ -1,0 +1,82 @@
+.header {
+  background-color: #FFFFFF;
+  background-image: url("../images/background_header.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  min-height: 720px;
+  max-height: 800px;
+  height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+.header__title {
+  font-family:"Noto Serif";
+  font-style: italic;
+  font-weight: normal;
+  font-size: 58px;
+  color: #000000;
+  line-height: 72px;
+  max-width: 709px;
+  margin-top: 183px;
+  margin-left: 80px;
+  margin-bottom: 28px;
+}
+
+.header__span-accent{
+  font-family: "Noto Serif";
+  font-style: italic;
+  font-weight: normal;
+  font-size: 58px;
+  line-height: 72px;
+  display: block;
+  color: #2f80ed;
+}
+.header__span {
+  font-family: "Inter";
+ font-style: normal;
+ font-weight: 500;
+ font-size: 58px;
+ letter-spacing: -1px;
+ display: block;
+}
+.header__description {
+  font-family: "Noto Serif";
+  font-style: normal;
+  font-weight: normal;
+  font-size: 20px;
+  line-height: 30px;
+  text-align: justify;
+  margin-left: 80px;
+  max-width: 683px;
+  margin-top: 0;
+
+}
+.header__description-text {
+  display: block;
+}
+.header__image {
+  position: absolute;
+  width: 646px;
+  height: 568px;
+  right: 5px;
+  top: 124px;
+}
+
+.header__footer {
+  display: flex;
+  position: relative;
+  align-items: flex-end;
+  justify-content: space-between;
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 16px;
+  color: #6F6F6F;
+  margin: auto 80px 40px 80px;
+}
+
+.header__paragraph {
+  margin: 0;
+}

@@ -1,0 +1,40 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding-top: 30px;
+
+}
+.nav__logo {
+ /* position: relative;
+  top: 30px;
+  left: 30px; */
+  width: 105px;
+  height: 39px;
+}
+
+.nav__links {
+ display: flex;
+  /*position: relative; */
+  justify-content: flex-end;
+  column-gap: 20px;
+  list-style-type: none;
+  margin-right: 80px;
+  /*bottom: 30px; */
+  padding: 0;
+
+}
+
+.nav__link {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 20px;
+  text-decoration: none;
+  color: #000000;
+}
+.nav__link:hover {
+  color: #2F80ED;
+}
