@@ -11,6 +11,7 @@
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
+  position: relative;
 }
 .header__title {
   font-family:"Noto Serif";
@@ -31,7 +32,6 @@
   font-weight: normal;
   font-size: 58px;
   line-height: 72px;
-  display: block;
   color: #2f80ed;
 }
 .header__span {
@@ -40,7 +40,6 @@
  font-weight: 500;
  font-size: 58px;
  letter-spacing: -1px;
- display: block;
 }
 .header__description {
   font-family: "Noto Serif";
@@ -53,9 +52,6 @@
   max-width: 683px;
   margin-top: 0;
 
-}
-.header__description-text {
-  display: block;
 }
 .header__image {
   position: absolute;

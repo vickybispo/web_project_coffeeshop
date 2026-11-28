@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Café</title>
-  <meta name="description" content="Café para todos os gostos.">
-  <meta name="author" content="Vitória Bispo.">
-  <meta name="keywords" content="café, serviços, ambiente.">
+  <meta name="description" content="Café para todos os gostos">
+  <meta name="author" content="Vitória Bispo">
+  <meta name="keywords" content="café, serviços, ambiente">
   <link rel="stylesheet" href="./pages/index.css">
   <link rel="icon" href="favicon.ico">
    <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,63 +31,62 @@
       </ul>
     </nav>
     <h1 class="header__title">
-      <span class="header__span-accent">Café especial &nbsp;</span><span class="header__span">na biblioteca Triple Peaks</span>
+      <span class="header__span-accent">Café especial</span> <span class="header__span">na biblioteca Triple Peaks</span>
     </h1>
     <p class="header__description">
-    <span class="header__description-text"> Esta é nossa zona de estudo! Temos aquele cafezinho para energizar &nbsp;</span>
+    <span class="header__description-text"> Esta é nossa zona de estudo! Temos aquele cafezinho para energizar</span>
       você e vibrações aconchegantes para soltar a criatividade.
     </p>
     <img src="./images/inside_coffee_shop.png" class="header__image" alt="imagem do interior do café">
-    <footer class="header__footer">
+    <div class="header__footer">
       <div class="header__p">
       <p class="header__paragraph">Horários:</p>
       <p class="header__paragraph">Segunda a sexta (10:00 – 19:00)</p>
       <p class="header__paragraph">Sábado a domingo (11:00 – 18:00)</p>
       </div>
      <p class="header__paragraph">200 Success Avenue, a cidade de Triple Peaks</p>
-    </footer>
+    </div>
     </header>
   <main class="content">
     <section class="recipes" id="recipes">
      <h2 class="recipes__title">Receitas</h2>
-     <p class="recipes__subtitle">Confira algumas receitas que coletamos para<br>
+     <p class="recipes__subtitle">Confira algumas receitas que coletamos para
       seu lanchinho caseiro:
       </p>
-     <div class="recipes__videos">
-     <div class="recipes__video-item">
-      <iframe class="recipes__iframe" src="https://www.youtube.com/embed/j6VlT_jUVPc?si=_uYIZg3mhYhaB8Jh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+     <ul class="recipes__videos">
+     <li class="recipes__video-item">
+      <iframe class="recipes__iframe" src="https://www.youtube.com/embed/j6VlT_jUVPc?si=_uYIZg3mhYhaB8Jh" title="Receita Aeropress" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
       </iframe>
-      <div class="recipes__video-info">
-      <p class="recipes__video-caption">
-      Receita Aeropress
-      </p>
-      <p class="recipes__video-duration">
+      <p class="recipes__video-info">
+      <span class="recipes__video-caption">
+      Receita Aeropress</span>
+      <span class="recipes__video-duration">
     ~5min
-  </p>
-</div>
-     </div>
-     <div class="recipes__video-item">
-      <iframe class="recipes__iframe" src="https://www.youtube.com/embed/st571DYYTR8?si=B42KtdZjUFx3v8kP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+  </span>
+</p>
+     </li>
+     <li class="recipes__video-item">
+      <iframe class="recipes__iframe" src="https://www.youtube.com/embed/st571DYYTR8?si=B42KtdZjUFx3v8kP" title="Receita de Prensa Francesa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
       </iframe>
-      <div class="recipes__video-info">
-      <p class="recipes__video-caption">
+      <p class="recipes__video-info">
+      <span class="recipes__video-caption">
        Receita de Prensa Francesa
-      </p>
-      <p class="recipes__video-duration">
+      </span>
+      <span class="recipes__video-duration">
     ~15min
-  </p>
-</div>
-     </div>
-     </div>
+  </span>
+</p>
+     </li>
+     </ul>
     </section>
     <section class="reservation" id="reservation">
-      <h3 class="reservation__title">Reservar uma mesa</h3>
+      <h2 class="reservation__title">Reservar uma mesa</h2>
     <form class="form reservation__form">
     <fieldset class="form__fieldset">
     <label class="form__label" for="name">Nome *</label>
     <input type="text" id="name" required class="form__input" placeholder="Nome">
     <label class="form__label" for="number">Número de convidados *</label>
-    <input type="number" id="number" required placeholder="1-8" class="form__input">
+    <input type="number" id="number" required placeholder="1-8" min="1" max="8" class="form__input">
     <label class="form__label" for="meeting-time">Data e hora *</label>
     <input type="datetime-local" id="meeting-time" required class="form__input">
     <label class="form__label" for="email">Seu e-mail *</label>
@@ -103,9 +102,9 @@
   <footer class="footer" id="contatos">
     <div class="footer__content">
        <div class="footer__circle"></div>
-        <img class="footer__logo" src="./images/logo_coffeeshop_light.svg" alt="Logo">
+        <img class="footer__logo" src="./images/logo_coffeeshop_light.svg" alt="Logo do Café">
         <div class="footer__social">
-        <h4 class="footer__social-heading">Mídia social</h4>
+        <h3 class="footer__social-heading">Mídia social</h3>
         <ul class="footer__list">
           <li class="footer__list-item">
              <a href="#" class="footer__social-link">

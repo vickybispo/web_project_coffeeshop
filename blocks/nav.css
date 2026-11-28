@@ -7,21 +7,16 @@
 
 }
 .nav__logo {
- /* position: relative;
-  top: 30px;
-  left: 30px; */
   width: 105px;
   height: 39px;
 }
 
 .nav__links {
  display: flex;
-  /*position: relative; */
   justify-content: flex-end;
   column-gap: 20px;
   list-style-type: none;
   margin-right: 80px;
-  /*bottom: 30px; */
   padding: 0;
 
 }
