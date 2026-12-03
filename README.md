@@ -5,3 +5,7 @@
  
 ### Melhorias futuras 
 Como melhoria futura, pretendo tornar o site responsivo para diferentes dispositivos (celulares e tablets), utilizando media queries, sem prejudicar o layout atual. Também gostaria de adicionar uma seção de cardápio e opção de take up/delivery, Utilizar também o Javascrip para validar as informações do formulário. 
+
+#### LINK DO PROJETO
+
+Acesse o projeto publicado aqui:  https://vickybispo.github.io/web_project_coffeeshop/
